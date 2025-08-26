@@ -1,0 +1,19 @@
+### Required Libraries:
+
+1.numpy
+2.pandas
+3.matplotlib
+4.seaborn
+5.plotly
+6.statsmodels
+7.sklearn
+8.tensorflow / keras
+9.prophet
+10.joblib
+11.itertools
+12.streamlit
+13.alpha_vantage
+14.arima
+15.sarima
+16.lstm
+17.timeseries
